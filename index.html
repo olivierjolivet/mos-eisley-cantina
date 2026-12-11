@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- ↑ Indique au navigateur qu'il s'agit d'un document HTML5 (doit toujours être la toute première ligne) -->
 <!-- Racine de la page. lang="en" = contenu en anglais (utile pour les lecteurs d'écran et le SEO) -->
-<html lang="en">
+<html lang="en" class="scroll-smooth scroll-pt-32 md:scroll-pt-20">
   <!-- ===================== HEAD : informations invisibles sur la page ===================== -->
   <head>
     <!-- Encodage des caractères (accents, symboles…) -->
@@ -31,7 +31,7 @@
          bg-slate-950/50 = fond noir à 50 % d'opacité : laisse voir le dégradé de la page derrière le header ;
          backdrop-blur-md = floute ce qui passe derrière le header au défilement, pour que le menu reste lisible -->
       <header
-        class="sticky top-0 z-20 border-b border-white/10 bg-slate-950/50 backdrop-blur-md"
+        class="sticky top-0 z-20 border-b border-white/10 bg-slate-950/50 backdrop-blur-md shadow-md"
       >
         <!-- Conteneur centré (mx-auto) de largeur max 6xl.
            Sur mobile : éléments empilés (flex-col).
@@ -257,7 +257,9 @@
             <!-- Ligne 3 (p) : sous-titre gris clair.
                  Responsive : text-base (16px) sur mobile, text-lg (18px) à partir de sm ;
                  mx-auto max-w-xl = largeur limitée ET centrée (sans mx-auto, le bloc resterait collé à gauche) -->
-            <p class="mx-auto mt-4 max-w-xl text-base text-slate-300 sm:text-lg">
+            <p
+              class="mx-auto mt-4 max-w-xl text-base text-slate-300 sm:text-lg"
+            >
               Three things you can count on at the Cantina, every single night.
             </p>
           </div>
@@ -330,6 +332,39 @@
           <!-- Fin de la grille des cartes -->
         </section>
         <!-- Fin de la section features -->
+
+        <!-- ===================== MENU ===================== -->
+        <section
+          id="menu"
+          aria-labelledby="menu-title"
+          class="mx-auto max-w-6xl px-6 py-12 md:py-20"
+        >
+          <h2 id="menu-title" class="text-3xl font-bold text-white md:text-4xl">
+            Menu
+          </h2>
+          <ul class="mt-6 space-y-3 text-slate-300">
+            <li>Jawa Juice — 4 credits</li>
+            <li>Blue milk — 3 credits</li>
+            <li>Corellian ale — 6 credits</li>
+          </ul>
+        </section>
+
+        <!-- ===================== LIVE MUSIC ===================== -->
+        <section
+          id="live-music"
+          aria-labelledby="live-music-title"
+          class="mx-auto max-w-6xl px-6 py-12 md:py-20"
+        >
+          <h2
+            id="live-music-title"
+            class="text-3xl font-bold text-white md:text-4xl"
+          >
+            Live music
+          </h2>
+          <p class="mt-6 text-slate-300">
+            Figrin D'an &amp; the Modal Nodes play every night from 9 pm.
+          </p>
+        </section>
       </main>
     </div>
     <!-- Fin du fond en dégradé -->
