@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- ↑ Indique au navigateur qu'il s'agit d'un document HTML5 (doit toujours être la toute première ligne) -->
 <!-- Racine de la page. lang="en" = contenu en anglais (utile pour les lecteurs d'écran et le SEO) -->
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <!-- ===================== HEAD : informations invisibles sur la page ===================== -->
   <head>
     <!-- Encodage des caractères (accents, symboles…) -->
@@ -31,7 +31,7 @@
          bg-slate-950/50 = fond noir à 50 % d'opacité : laisse voir le dégradé de la page derrière le header ;
          backdrop-blur-md = floute ce qui passe derrière le header au défilement, pour que le menu reste lisible -->
       <header
-        class="sticky top-0 z-20 border-b border-white/10 bg-slate-950/50 backdrop-blur-md"
+        class="sticky top-0 z-20 border-b border-white/10 bg-slate-950/50 backdrop-blur-md shadow-md"
       >
         <!-- Conteneur centré (mx-auto) de largeur max 6xl.
            Sur mobile : éléments empilés (flex-col).
@@ -257,7 +257,9 @@
             <!-- Ligne 3 (p) : sous-titre gris clair.
                  Responsive : text-base (16px) sur mobile, text-lg (18px) à partir de sm ;
                  mx-auto max-w-xl = largeur limitée ET centrée (sans mx-auto, le bloc resterait collé à gauche) -->
-            <p class="mx-auto mt-4 max-w-xl text-base text-slate-300 sm:text-lg">
+            <p
+              class="mx-auto mt-4 max-w-xl text-base text-slate-300 sm:text-lg"
+            >
               Three things you can count on at the Cantina, every single night.
             </p>
           </div>
